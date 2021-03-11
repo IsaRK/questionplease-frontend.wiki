@@ -4,7 +4,7 @@
 
 [Official Tutorial - Basic Redux Data Flow](https://redux.js.org/tutorials/essentials/part-3-data-flow)
 
-![Basic Flow](https://medium.com/swinginc/react-redux-typescript-into-the-better-frontend-tutorial-d32f46e97995)
+![Basic Flow](https://miro.medium.com/max/1250/1*9B6AihnjsE2X1KofstLCXg.png)
 
 [FreeCodeCamp - Simple Store/Reducer/ActionCreator example](https://www.freecodecamp.org/news/how-to-use-redux-in-your-react-typescript-app/)
 
